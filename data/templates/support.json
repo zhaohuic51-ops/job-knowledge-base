@@ -1,0 +1,15 @@
+{
+  "sequence": "support",
+  "role": "industry",
+  "source": "template",
+  "data": {
+    "positioning": {"text": "为组织提供专业职能支持，保障业务顺畅运转", "source": "template"},
+    "orgPosition": {"text": "通常归属对应职能中心，服务全员", "source": "template"},
+    "valueProp": {"text": "以专业能力降低组织协作成本、控制风险", "source": "template"},
+    "workGoals": {"text": "职能服务响应、流程合规与组织满意度", "source": "template"},
+    "fixedDuties": ["流程执行与优化", "跨部门协作", "数据与档案管理", "制度落地", "风险控制"],
+    "dailyWork": ["日常事务处理", "审批与登记", "会议支持", "信息同步"],
+    "tools": ["OA", "办公套件", "专业系统", "协作平台"],
+    "outputs": {"periodic": "职能报表、流程文档", "project": "专项方案、制度文件"}
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "sequence": "channel-market",
+  "role": "industry",
+  "source": "template",
+  "data": {
+    "positioning": {"text": "通过渠道与品牌建设获取用户并扩大市场影响力", "source": "template"},
+    "orgPosition": {"text": "通常归属市场或渠道部门，贴近销售与运营", "source": "template"},
+    "valueProp": {"text": "让目标用户低成本接触产品并形成转化", "source": "template"},
+    "workGoals": {"text": "线索量、品牌声量、渠道 ROI 与活动效果", "source": "template"},
+    "fixedDuties": ["渠道拓展与维护", "品牌内容策划", "活动执行", "投放优化", "市场数据分析"],
+    "dailyWork": ["渠道沟通", "素材更新", "投放监控", "活动复盘"],
+    "tools": ["投放平台", "CRM", "内容平台", "数据看板"],
+    "outputs": {"periodic": "渠道周报、投放报告", "project": "品牌 campaign、渠道合作方案"}
+  }
+}

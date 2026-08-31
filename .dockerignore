@@ -1,0 +1,13 @@
+node_modules
+.next
+data/job-map.db
+data/job-map.db.bak-*
+data/backups
+.git
+.gitignore
+.env*
+test-results
+playwright-report
+coverage
+tests
+e2e

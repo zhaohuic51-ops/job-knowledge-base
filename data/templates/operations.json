@@ -1,0 +1,15 @@
+{
+  "sequence": "operations",
+  "role": "industry",
+  "source": "template",
+  "data": {
+    "positioning": {"text": "推动用户活跃与商业转化，衔接产品与市场", "source": "template"},
+    "orgPosition": {"text": "通常归属增长运营部门，贴近业务执行", "source": "template"},
+    "valueProp": {"text": "把业务策略落地为可执行的运营动作并持续迭代", "source": "template"},
+    "workGoals": {"text": "用户增长、留存、转化与内容/活动运营目标达成", "source": "template"},
+    "fixedDuties": ["用户分层运营", "活动策划与复盘", "内容与渠道运营", "数据看板维护", "跨部门协作"],
+    "dailyWork": ["日报/周报", "社群与用户反馈处理", "活动执行与监控", "数据取数与异动排查"],
+    "tools": ["Excel", "数据看板", "内容平台", "增长实验工具"],
+    "outputs": {"periodic": "运营周报/月报、活动复盘", "project": "增长专题方案、分层运营手册"}
+  }
+}

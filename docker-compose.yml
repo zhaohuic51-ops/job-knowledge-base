@@ -1,0 +1,12 @@
+services:
+  app:
+    build: .
+    image: job-knowledge-base:latest
+    container_name: job-knowledge-base
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      - APP_KEY_SECRET=${APP_KEY_SECRET:-change-me-in-production}
+    volumes:
+      - ./data:/app/data

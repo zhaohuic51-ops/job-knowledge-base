@@ -1,0 +1,15 @@
+{
+  "sequence": "research",
+  "role": "industry",
+  "source": "template",
+  "data": {
+    "positioning": {"text": "构建和维护系统能力，支撑业务功能交付", "source": "template"},
+    "orgPosition": {"text": "通常归属产研体系，向技术负责人汇报", "source": "template"},
+    "valueProp": {"text": "以稳定、可扩展的技术实现保障业务增长", "source": "template"},
+    "workGoals": {"text": "需求交付、系统稳定性、性能与工程质量", "source": "template"},
+    "fixedDuties": ["需求评审与技术方案", "核心模块开发", "代码评审与质量保障", "线上问题排查", "技术文档沉淀"],
+    "dailyWork": ["开发任务推进", "缺陷修复", "联调与发布", "值班与监控"],
+    "tools": ["IDE", "Git", "CI/CD", "监控平台", "数据库工具"],
+    "outputs": {"periodic": "迭代交付记录、发布报告", "project": "技术方案、架构设计文档"}
+  }
+}

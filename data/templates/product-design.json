@@ -1,0 +1,15 @@
+{
+  "sequence": "product-design",
+  "role": "industry",
+  "source": "template",
+  "data": {
+    "positioning": {"text": "定义产品方向与体验，推动需求高质量落地", "source": "template"},
+    "orgPosition": {"text": "通常归属产品设计团队，面向业务与技术协作", "source": "template"},
+    "valueProp": {"text": "把用户需求转化为清晰、可交付的产品方案", "source": "template"},
+    "workGoals": {"text": "产品规划、需求质量、体验一致性与项目推进", "source": "template"},
+    "fixedDuties": ["用户与市场研究", "需求分析与产品设计", "原型与文档输出", "研发评审", "数据反馈迭代"],
+    "dailyWork": ["需求池维护", "会议与评审", "原型更新", "上线验收"],
+    "tools": ["Figma", "Axure", "需求管理工具", "数据分析平台"],
+    "outputs": {"periodic": "需求文档、版本说明", "project": "产品方案、用户研究报告"}
+  }
+}
