@@ -26,7 +26,7 @@ pnpm install
 pnpm dev
 ```
 
-打开 [http://localhost:3000](http://localhost:3000)，注册账号后，在设置页配置模型 Key（DeepSeek）和向量 Key（豆包/火山方舟），即可新建岗位并开始使用。
+启动本地服务后访问 [http://localhost:3000](http://localhost:3000)，注册账号后，在设置页配置模型 Key（DeepSeek）和向量 Key（豆包/火山方舟），即可新建岗位并开始使用。
 
 ## 测试与构建
 
@@ -52,7 +52,7 @@ pnpm dev
 docker compose up -d --build
 ```
 
-打开 [http://localhost:3000](http://localhost:3000)。数据保存在宿主机 `./data`，首次启动会自动补齐模板文件。生产环境务必通过环境变量设置 `APP_KEY_SECRET`（强随机值）；如果直接复用现有数据库，需要保持与原来一致的密钥，否则已加密的模型 Key 无法解密。
+启动容器后访问 [http://localhost:3000](http://localhost:3000)。数据保存在宿主机 `./data`，首次启动会自动补齐模板文件。生产环境务必通过环境变量设置 `APP_KEY_SECRET`（强随机值）；如果直接复用现有数据库，需要保持与原来一致的密钥，否则已加密的模型 Key 无法解密。
 
 ## License
 
