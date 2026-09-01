@@ -37,15 +37,6 @@ pnpm build
 pnpm e2e
 ```
 
-## 本地运行
-
-```bash
-pnpm install
-pnpm dev
-```
-
-启动本地服务后访问 [http://localhost:3000](http://localhost:3000)。
-
 ## Docker 运行
 
 ```bash
