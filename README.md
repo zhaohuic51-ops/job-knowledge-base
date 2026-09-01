@@ -44,7 +44,7 @@ pnpm install
 pnpm dev
 ```
 
-打开 [http://localhost:3000](http://localhost:3000)。
+启动本地服务后访问 [http://localhost:3000](http://localhost:3000)。
 
 ## Docker 运行
 
